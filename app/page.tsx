@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <section className="hero" aria-labelledby="hero-title">
         <div>
-          <h1 id="hero-title">Find your next campus event.</h1>
+          <h1 id="hero-title">Explore upcoming campus events.</h1>
           <p>Explore workshops, club meetups, and activities across campus.</p>
           <Link className="button button-light" href="/events">Browse events <span aria-hidden="true">→</span></Link>
         </div>
