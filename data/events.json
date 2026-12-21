@@ -1,0 +1,62 @@
+[
+  {
+    "id": "open-source-huddle",
+    "title": "Open Source Huddle",
+    "category": "Technology",
+    "date": "2027-01-11",
+    "time": "2:00–3:30 PM",
+    "venue": "Computer Science Lab 2",
+    "summary": "Make your first contribution with help from the computing society.",
+    "description": "Bring a laptop and work through a small documentation or code contribution with a partner. Volunteer mentors will help you set up Git and understand the review process."
+  },
+  {
+    "id": "photowalk",
+    "title": "Campus Photowalk",
+    "category": "Arts",
+    "date": "2027-01-13",
+    "time": "4:00–5:15 PM",
+    "venue": "Main Library Steps",
+    "summary": "Explore the campus in afternoon light with the photography club.",
+    "description": "Meet outside the library and follow an accessible route through the courtyards and gardens. A phone camera is enough. The group will share a few frames at the end."
+  },
+  {
+    "id": "five-a-side",
+    "title": "Five-a-Side Mixer",
+    "category": "Sports",
+    "date": "2027-01-15",
+    "time": "3:30–5:00 PM",
+    "venue": "Football Ground",
+    "summary": "Join a casual match and meet players from other sections.",
+    "description": "Players will be grouped on arrival for a series of short matches. Wear appropriate footwear, bring water, and arrive ten minutes early for the team draw."
+  },
+  {
+    "id": "cv-clinic",
+    "title": "CV and Portfolio Clinic",
+    "category": "Careers",
+    "date": "2027-01-18",
+    "time": "12:30–2:00 PM",
+    "venue": "Seminar Room B",
+    "summary": "Get peer feedback on how you present your projects and experience.",
+    "description": "Bring a one-page CV or a link to a portfolio. The session begins with a short walkthrough of project descriptions, followed by small-group review."
+  },
+  {
+    "id": "design-sprint",
+    "title": "Interface Design Sprint",
+    "category": "Technology",
+    "date": "2027-01-20",
+    "time": "2:30–4:00 PM",
+    "venue": "Innovation Studio",
+    "summary": "Sketch and test a small interface with a team in 90 minutes.",
+    "description": "Teams will choose a campus problem, sketch a solution, and test it with another team. Bring paper or your preferred design tool."
+  },
+  {
+    "id": "short-film-evening",
+    "title": "Short Film Evening",
+    "category": "Arts",
+    "date": "2027-01-22",
+    "time": "5:00–6:30 PM",
+    "venue": "Auditorium",
+    "summary": "Watch a selection of student films and join the discussion.",
+    "description": "The film club will present a set of short student productions. Stay for a conversation about the writing, editing, and production decisions behind each film."
+  }
+]
